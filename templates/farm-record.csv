@@ -1,0 +1,3 @@
+date,plot,crop_or_livestock,activity,input_or_service,quantity,unit,unit_cost_ghs,total_cost_ghs,supplier_or_worker,payment_method,notes
+2026-04-01,EXAMPLE - replace this row,Maize,Planting,Seed,10,kg,45,450,Example agro shop,Mobile money,Example row only
+,,,,,,,,,,,
