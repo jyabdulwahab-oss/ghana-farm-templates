@@ -1,0 +1,3 @@
+date,animal_type,event,number_of_animals,total_animals_after_event,treatment_or_feed,cost_ghs,income_ghs,buyer_or_provider,next_due_date,notes
+2026-04-01,EXAMPLE Goats - replace this row,Vaccination,12,12,Example vaccine,120,0,Example vet,2026-10-01,Example row only
+,,,,,,,,,,
