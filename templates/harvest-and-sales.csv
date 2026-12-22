@@ -1,0 +1,3 @@
+date,plot,crop,harvest_quantity,unit,quantity_sold,unit_price_ghs,total_received_ghs,buyer,payment_method,payment_status,quantity_stored,storage_location,losses,notes
+2026-06-30,EXAMPLE - replace this row,Maize,20,bags (100 kg),15,650,9750,Example buyer,Mobile money,Paid,5,Home store,0,Example row only
+,,,,,,,,,,,,,,
